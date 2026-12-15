@@ -1,1 +1,3 @@
-<img width="480" height="258" alt="f239cfef0911a4e2cd8f5fca9031e80f" src="https://github.com/user-attachments/assets/1db1179e-0cb3-43e8-b2bf-946c1dd16ab8" />
+<img width="2033" height="1652" alt="Không Có Tiêu Đề48_20261215221352" src="https://github.com/user-attachments/assets/a71d6d5d-e780-43a3-b29e-b10978a51255" />
+
+credit : Batt4
