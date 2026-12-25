@@ -1,1 +1,1 @@
-<img width="500" height="375" alt="tumblr_m1py6lyepq1qbyhsno1_500" src="https://github.com/user-attachments/assets/0d52bd3e-f61b-4c40-a741-be3b3e76eb4e" />
+<img width="220" height="165" alt="beatles-dancing" src="https://github.com/user-attachments/assets/791f50c9-7a16-4636-9975-fbd206f124ef" />
